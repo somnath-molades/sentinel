@@ -65,9 +65,9 @@ packs audit                       # validate the registry
 
 Sentinel is for code you own or are authorized to assess. That is enforced rather than requested: the tool accepts a local filesystem path or a GitHub repository your authenticated account can read, and refuses anything else. You attest authorization per target before anything is read.
 
-The scope lock narrows what Sentinel will do. It does not prove you are authorized — that remains your responsibility, and the terms are explicit about it. See [`AUTHORIZATION.md`](AUTHORIZATION.md), [`ACCEPTABLE-USE.md`](ACCEPTABLE-USE.md) and [`TERMS.md`](TERMS.md).
+The scope lock narrows what Sentinel will do. It does not prove you are authorized — that remains your responsibility, and the docs are explicit about it. See [`AUTHORIZATION.md`](AUTHORIZATION.md) and [`ACCEPTABLE-USE.md`](ACCEPTABLE-USE.md).
 
-**The legal documents are not finished.** Each states on its first line that it is pending review by qualified counsel, and several carry unfilled placeholders. Treat them as drafts.
+Warranty and liability are the MIT License's, unchanged — see [`LICENSE`](LICENSE). The project deliberately does not add terms of its own on top of it.
 
 ## Technique registry
 

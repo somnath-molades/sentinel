@@ -1,4 +1,4 @@
-> This document is not legal advice and is pending review by qualified counsel.
+> This document is not legal advice. It describes how Sentinel behaves and what the project asks of you.
 
 # Acceptable use
 
@@ -22,3 +22,9 @@ Sentinel is a defensive tool. Use it to find and fix weaknesses in code you own 
 Sentinel is read-only and refuses any target that is not a local filesystem path or a GitHub repository your `gh` login can access. These limits are part of the design, and they are what keep a defensive tool defensive. Changes that widen them need explicit maintainer review.
 
 If you see misuse of the project, report it as described in `SECURITY.md`.
+
+## What Sentinel does not promise
+
+Sentinel is MIT-licensed and provided "as is" — see `LICENSE`. In practice that means it may miss vulnerabilities, report ones that do not exist, or propose fixes that are wrong or incomplete. Review every finding and every proposed change before relying on it. An empty report is never evidence that code is safe, and Sentinel says so in its own output.
+
+You are responsible for being authorized to scan any target you give it, and for what you do with the output. The scope limit and the attestation prompt reduce the chance of accidental misuse; neither establishes that you have permission.

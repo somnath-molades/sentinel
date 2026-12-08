@@ -33,6 +33,10 @@ Each entry says what is wrong, where, and why it was deferred. Where a finding w
 
 Not findings but launch blockers from this task: ten placeholders need a human before publication (LICENSE copyright holder; SECURITY.md contact email, acknowledgement time, assessment time, fix and disclosure policy, reporter credit, project status, supported versions; TERMS.md governing law and contact), plus counsel review of all documents (spec section 9.5).
 
+**CLOSED 2026-12-08, by reducing the surface rather than filling it.** The owner decided against commissioning a counsel review for an unfunded MIT project, so the documents that needed one were cut instead. `LICENSE` names the copyright holder. `TERMS.md` is **deleted**: it restated MIT and then added liability and governing-law language of its own, which is exactly what needed a lawyer — the project now adds no terms on top of MIT, and `ACCEPTABLE-USE.md` carries the plain-language warranty and authorization statements that were worth keeping. `SECURITY.md` points at GitHub private vulnerability reporting (so no address is published), and its response commitments are replaced by an explicit statement that handling is best effort on no fixed timetable; a promise a single maintainer cannot keep is worse than none. The "pending review by qualified counsel" banner is gone from every document, because it is no longer true. `legal-docs.test.ts` now fails if any document reintroduces a placeholder, a counsel-review claim or a response deadline. T2-3's note about an untested TERMS misuse clause is moot.
+
+Still open from spec section 9.5: nothing, unless Sentinel is ever hosted, sold or bundled commercially — at which point the warranty and liability position should be reviewed properly, because MIT's disclaimer is doing all the work today.
+
 ## Task 3: technique and pack schema
 
 - T3-1. `scripts/gen-schema.mjs:4` imports zod by a relative path into `packages/core/node_modules`, which a hoisted install would break. Durable fix: export a `techniqueJsonSchema()` helper from core.

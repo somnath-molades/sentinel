@@ -1,4 +1,4 @@
-> This document is not legal advice and is pending review by qualified counsel.
+> This document is not legal advice. It describes how Sentinel behaves and what the project asks of you.
 
 # Authorization to scan
 
@@ -33,4 +33,4 @@ Anything else is refused by the tool. That includes URLs of running applications
 
 This limit narrows what Sentinel will do. It does not prove you are authorized: a local path or a repository you can reach may still belong to someone else. Authorization remains your responsibility.
 
-See `TERMS.md` for liability and `ACCEPTABLE-USE.md` for the use rules.
+See `ACCEPTABLE-USE.md` for the use rules and `LICENSE` for the warranty disclaimer.
